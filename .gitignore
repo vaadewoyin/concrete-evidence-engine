@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Research data
+data/raw/
+data/processed/
+*.pdf
+
+# Model artifacts
+models/
+checkpoints/
+*.safetensors
+*.pt
+
+# Local databases
+*.db
+*.duckdb
+
+# Development caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
