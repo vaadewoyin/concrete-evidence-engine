@@ -247,3 +247,10 @@ checkpoints/
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+
+data/manifests/
+data/pdfs/
+src/concrete_evidence/ingestion/test.py
+.env
+*.Zone.Identifier
